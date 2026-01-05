@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Dotnet.Code/Dotnet.Code.csproj" />
+  <Project Path="DotnetTest/DotnetTest.csproj" />
+</Solution>
